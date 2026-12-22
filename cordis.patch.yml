@@ -1,0 +1,8 @@
+# Calendar bundle: an Apple Calendar style month view over the profile
+# storage domain, served to the browser half through /api/calendar and to
+# the agent through the `calendar` tool. Automation tasks and per-day token
+# usage are read live from the Host `schedule`, `sessionController`, and
+# `sessionQuery` services when they are mounted.
+- insert:
+    - id: calendar
+      name: '@local/dsh-calendar'

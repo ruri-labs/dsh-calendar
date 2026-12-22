@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- month grid frame -->
+  <rect x="32" y="28" width="380" height="244" rx="12" fill="#F7F8FA" stroke="#C9CFD8" stroke-width="1.5"/>
+  <!-- header band -->
+  <path d="M32 40 a12 12 0 0 1 12 -12 h356 a12 12 0 0 1 12 12 v22 H32 Z" fill="#D64545"/>
+  <circle cx="52" cy="45" r="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="64" y="41" width="72" height="9" rx="4.5" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M382 40 l8 5 l-8 5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <path d="M366 40 l-8 5 l8 5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <!-- weekday dashes -->
+  <g fill="#A6ADBA">
+    <rect x="48" y="72" width="22" height="6" rx="3"/>
+    <rect x="102" y="72" width="22" height="6" rx="3"/>
+    <rect x="156" y="72" width="22" height="6" rx="3"/>
+    <rect x="211" y="72" width="22" height="6" rx="3"/>
+    <rect x="265" y="72" width="22" height="6" rx="3"/>
+    <rect x="319" y="72" width="22" height="6" rx="3"/>
+    <rect x="373" y="72" width="22" height="6" rx="3"/>
+  </g>
+  <!-- grid lines -->
+  <g stroke="#DDE1E8" stroke-width="1">
+    <path d="M86.3 84 V272 M140.6 84 V272 M194.9 84 V272 M249.1 84 V272 M303.4 84 V272 M357.7 84 V272"/>
+    <path d="M32 121.6 H412 M32 159.2 H412 M32 196.8 H412 M32 234.4 H412"/>
+  </g>
+  <!-- day numbers -->
+  <g fill="#8A94A6">
+    <circle cx="45" cy="95" r="3"/><circle cx="99" cy="95" r="3"/><circle cx="153" cy="95" r="3"/>
+    <circle cx="262" cy="95" r="3"/><circle cx="316" cy="95" r="3"/><circle cx="370" cy="95" r="3"/>
+    <circle cx="45" cy="132.6" r="3"/><circle cx="153" cy="132.6" r="3"/><circle cx="208" cy="132.6" r="3"/><circle cx="316" cy="132.6" r="3"/><circle cx="370" cy="132.6" r="3"/>
+    <circle cx="99" cy="170.2" r="3"/><circle cx="208" cy="170.2" r="3"/><circle cx="262" cy="170.2" r="3"/><circle cx="316" cy="170.2" r="3"/><circle cx="370" cy="170.2" r="3"/>
+    <circle cx="45" cy="207.8" r="3"/><circle cx="153" cy="207.8" r="3"/><circle cx="262" cy="207.8" r="3"/><circle cx="370" cy="207.8" r="3"/>
+    <circle cx="99" cy="245.4" r="3"/><circle cx="208" cy="245.4" r="3"/><circle cx="316" cy="245.4" r="3"/><circle cx="370" cy="245.4" r="3"/>
+  </g>
+  <!-- today: filled accent circle -->
+  <circle cx="208" cy="170.2" r="7.5" fill="#D64545"/>
+  <circle cx="208" cy="170.2" r="3" fill="#FFFFFF"/>
+  <!-- event chips -->
+  <rect x="146" y="103" width="44" height="8" rx="4" fill="#3E63DD" opacity="0.85"/>
+  <rect x="255" y="103" width="38" height="8" rx="4" fill="#30A46C" opacity="0.85"/>
+  <rect x="38" y="140.6" width="42" height="8" rx="4" fill="#F76B15" opacity="0.85"/>
+  <rect x="146" y="140.6" width="36" height="8" rx="4" fill="#8E4EC6" opacity="0.85"/>
+  <rect x="255" y="178.2" width="40" height="8" rx="4" fill="#00A2C7" opacity="0.85"/>
+  <rect x="38" y="215.8" width="38" height="8" rx="4" fill="#D6409F" opacity="0.85"/>
+  <rect x="255" y="215.8" width="44" height="8" rx="4" fill="#3E63DD" opacity="0.85"/>
+  <!-- automation task chip: outlined with clock mark -->
+  <rect x="146" y="178.2" width="42" height="8" rx="4" fill="#3E63DD" fill-opacity="0.14" stroke="#3E63DD" stroke-width="1"/>
+  <circle cx="152" cy="182.2" r="2.6" fill="none" stroke="#3E63DD" stroke-width="1"/>
+  <!-- executed task chip: dashed -->
+  <rect x="311" y="140.6" width="40" height="8" rx="4" fill="#3E63DD" fill-opacity="0.1" stroke="#3E63DD" stroke-width="1" stroke-dasharray="3 2"/>
+  <path d="M316 144.6 l2 2 l3.5 -4" fill="none" stroke="#3E63DD" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- usage heat dots -->
+  <circle cx="103" cy="90" r="2.4" fill="#3E63DD" opacity="0.45"/>
+  <circle cx="212" cy="127.6" r="2.4" fill="#3E63DB" opacity="0.7"/>
+  <circle cx="320" cy="203.2" r="2.4" fill="#3E63DD" opacity="1"/>
+  <circle cx="48" cy="241" r="2.4" fill="#3E63DD" opacity="0.6"/>
+  <!-- selected day panel -->
+  <rect x="430" y="28" width="178" height="244" rx="12" fill="#EDEFF2" stroke="#C9CFD8" stroke-width="1.5"/>
+  <rect x="446" y="46" width="92" height="11" rx="5.5" fill="#5B6472"/>
+  <rect x="446" y="63" width="56" height="7" rx="3.5" fill="#A6ADBA"/>
+  <!-- event rows -->
+  <circle cx="452" cy="88" r="4.5" fill="#3E63DD"/>
+  <rect x="464" y="84" width="30" height="7" rx="3.5" fill="#A6ADBA"/>
+  <rect x="500" y="84" width="88" height="7" rx="3.5" fill="#7B8494"/>
+  <circle cx="452" cy="108" r="4.5" fill="#30A46C"/>
+  <rect x="464" y="104" width="30" height="7" rx="3.5" fill="#A6ADBA"/>
+  <rect x="500" y="104" width="70" height="7" rx="3.5" fill="#7B8494"/>
+  <!-- task section -->
+  <circle cx="452" cy="134" r="5.5" fill="none" stroke="#3E63DD" stroke-width="1.4"/>
+  <path d="M452 131 v3 l2 1.4" fill="none" stroke="#3E63DD" stroke-width="1.2" stroke-linecap="round"/>
+  <rect x="464" y="130.5" width="124" height="7" rx="3.5" fill="#7B8494"/>
+  <circle cx="452" cy="154" r="5.5" fill="none" stroke="#A6ADBA" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+  <path d="M449.5 154 l1.8 1.8 l3.2 -3.6" fill="none" stroke="#A6ADBA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="464" y="150.5" width="104" height="7" rx="3.5" fill="#A6ADBA"/>
+  <!-- usage summary rows -->
+  <rect x="446" y="180" width="60" height="7" rx="3.5" fill="#A6ADBA"/>
+  <rect x="560" y="180" width="28" height="7" rx="3.5" fill="#7B8494"/>
+  <rect x="446" y="196" width="48" height="7" rx="3.5" fill="#A6ADBA"/>
+  <rect x="560" y="196" width="28" height="7" rx="3.5" fill="#7B8494"/>
+  <rect x="446" y="212" width="56" height="7" rx="3.5" fill="#A6ADBA"/>
+  <rect x="560" y="212" width="28" height="7" rx="3.5" fill="#7B8494"/>
+</svg>

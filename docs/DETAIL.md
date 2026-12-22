@@ -1,0 +1,1 @@
+![Apple Calendar style month view with event chips, automation task marks, and a selected-day panel](preview.svg)
